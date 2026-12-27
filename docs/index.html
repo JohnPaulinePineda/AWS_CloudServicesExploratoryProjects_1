@@ -7946,11 +7946,12 @@ a.anchor-link {
 <td>IAM identity center, Root user</td>
 <td>IAM users and federated identities provide controlled access to AWS resources. Root access should be avoided for routine operations.</td>
 </tr>
+<tr>
 <td>AWS Region</td>
 <td>US East (N. Virginia)</td>
 <td>Other AWS regions</td>
 <td>Region selection affects service availability, model availability, latency, data residency, and potentially pricing. Resources and integrations may also have regional compatibility requirements.</td>
-
+</tr>
 </tbody>
 </table>
 </div>
@@ -7986,21 +7987,24 @@ a.anchor-link {
 <td>Bucket owner enforced, Bucket owner preferred </td>
 <td>Bucket owner enforced disables ACLs and makes the bucket owner responsible for managing object access through policies. Bucket owner preferred and object writer retain ACL functionality for specific ownership scenarios.</td>
 </tr>
+<tr>
 <td>Public Access</td>
 <td>Block all public access disabled</td>
 <td>Block all public access enabled</td>
 <td>Keeping public access blocked prevents unintended exposure of objects. Disabling this setting can introduce security risks and should only be considered for legitimate public-distribution requirements.</td>
-
+</tr>
+<tr>
 <td>Access Control</td>
 <td>Access control lists</td>
 <td>IAM policies, Bucket policies</td>
 <td>IAM and bucket policies provide centralized, granular access management. ACLs provide an alternative object-level access mechanism but are generally discouraged for modern S3 implementations.</td>
-
+</tr>
+<tr>
 <td>Encryption</td>
 <td>Amazon S3-managed encryption (SSE-S3)</td>
 <td>AWS KMS encryption (SSE-KMS)</td>
 <td>SSE-S3 provides automatic encryption using S3-managed keys. SSE-KMS provides additional control over key management, access policies, and auditing, with potential additional costs and permissions requirements.</td>
-
+</tr>
 </tbody>
 </table>
 </div>
@@ -8096,16 +8100,18 @@ a.anchor-link {
 <td>TXT, HTML, Markdown, DOCX, and other supported formats</td>
 <td>Document format influences parsing requirements and the ability to extract meaningful content. Complex or multimodal documents may require specialized parsing capabilities.</td>
 </tr>
+<tr>
 <td>Document Accessibility</td>
 <td>Publicly accessible objects</td>
 <td>Private objects with IAM-authorized access</td>
 <td>Private storage is the recommended approach for enterprise knowledge repositories. Public access unnecessarily exposes potentially sensitive source material.</td>
-
+</tr>
+<tr>
 <td>Document Updates</td>
 <td>Overwrite existing objects</td>
 <td>Maintain versioned documents</td>
 <td>S3 Versioning helps preserve historical document versions and supports recovery from accidental modifications.</td>
-
+</tr>
 </tbody>
 </table>
 </div>
@@ -8202,21 +8208,24 @@ a.anchor-link {
 <td>Bucket owner enforced, Bucket owner preferred </td>
 <td>Selecting an already provisioned IAM role allows reuse of existing permissions and organizational policies but requires verification that the role has the necessary permissions and trust relationships. Allowing Amazon Bedrock to create a dedicated IAM role with the required permissions simplifies initial setup and provides a role associated with the Knowledge Base.</td>
 </tr>
+<tr>
 <td>Embedding Model Configuration</td>
 <td>Managed embedding model</td>
 <td>Custom embedding model</td>
 <td>Allowing Amazon Bedrock to manage the embedding model selection and associated infrastructure simplifies configuration and reduces the need to manage embedding-model settings and service limits. Selecting a supported Amazon Bedrock embedding model provides greater control over model selection but introduces considerations involving model compatibility, dimensions, and retrieval consistency.</td>
-
+</tr>
+<tr>
 <td>Vector-Storage Configuration</td>
 <td>Bedrock-managed storage</td>
 <td>Amazon OpenSearch Serverless, Amazon Aurora PostgreSQL with pgvector, Amazon Neptune Analytics</td>
 <td>Allowing Amazon Bedrock to manage the storage and indexing infrastructure reduces operational complexity and eliminates the need to provision a separate vector database. Other options provide greater control over vector indexing and search configurations but introduce additional infrastructure and cost considerations.</td>
-
+</tr>
+<tr>
 <td>Data-Source Configuration</td>
 <td>Amazon S3</td>
 <td>Sharepoint online, Confluence cloud, Google drive</td>
 <td>Data-source connector depends on the designated location containing the source documents. For this project, the S3 repository contains the PDF which will be processed and indexed during ingestion.</td>
-
+</tr>
 </tbody>
 </table>
 </div>
