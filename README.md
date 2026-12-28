@@ -1,4 +1,4 @@
-[**Generative Artificial Intelligence** : Building a Managed Knowledge Base with Amazon Bedrock](https://johnpaulinepineda.github.io/AWS_CloudServicesExploratoryProjects_1/)
+# [Generative Artificial Intelligence : Building a Managed Knowledge Base with Amazon Bedrock](https://johnpaulinepineda.github.io/AWS_CloudServicesExploratoryProjects_1/)
 
 [<img src="https://img.shields.io/badge/AWS-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="AWS Badge"/>](https://aws.amazon.com/) [<img src="https://img.shields.io/badge/S3-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="S3 Badge"/>](https://aws.amazon.com/s3/) [<img src="https://img.shields.io/badge/Bedrock-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="Bedrock Badge"/>](https://aws.amazon.com/bedrock/)
 
